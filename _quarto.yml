@@ -1,0 +1,17 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Presentation"
+  navbar:
+    left:
+      - href: presentation.qmd
+        text: Home
+
+format: 
+  revealjs:
+    theme: simple
+    slide-number: true
+    chalkboard: true
+
